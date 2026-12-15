@@ -1,0 +1,3 @@
+# Avid Newscutter
+
+Windows reference.
